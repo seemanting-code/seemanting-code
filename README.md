@@ -35,4 +35,4 @@ Finding possible account-takeover groups through shared devices and IP addresses
 
 ## Background
 
-Translation, coding, and tutoring — including English/Chinese work, which informs my interest in multilingual policy review and appeals quality.
+I have 8+ years of experience in Trust & Safety, focused on fraud and platform abuse investigations. In this portfolio, I use synthetic data to show how I investigate suspicious patterns, build detection rules, and decide what needs human review.
