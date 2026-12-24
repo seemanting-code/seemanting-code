@@ -25,6 +25,13 @@ Rule-based prioritisation of risky transactions in the simulated PaySim dataset.
 ### [ATO Fraud Triage](https://github.com/seemanting-code/ato-fraud-triage)
 Finding possible account-takeover groups through shared devices and IP addresses, with a local AI model drafting evidence-based case notes for a human investigator. Includes an office-network decoy to test false positives, and a comparison of two prompt versions — including where the second version got worse.
 
+### [ATO-to-Mule Withdrawal Scoring](https://github.com/seemanting-code/ato-mule-demo)
+After an account takeover, where does the money go? A synthetic crypto-exchange pipeline that scores withdrawals made within an hour of a foreign-country security event, adding points for a first-time destination and a destination already shared by three or more accounts **at or before** that withdrawal — no future evidence. Accounts scoring 3 or higher are flagged for human review; holds are simulated, not executed.
+
+- Fixing the shared-destination count to point-in-time evidence moved score-4 accounts from 400 to 286 — reported, not hidden
+- Benign stress checks included: a legitimate traveller resetting 2FA abroad still gets flagged, so a flag is a case for review, not proof of a mule network
+- Results are perfect by construction on this fixture and do not measure real-world performance
+
 ## How I work with AI
 
 - AI prepares evidence and drafts; a person owns the decision.
