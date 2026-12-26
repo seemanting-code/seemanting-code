@@ -32,6 +32,13 @@ After an account takeover, where does the money go? A synthetic crypto-exchange 
 - Benign stress checks included: a legitimate traveller resetting 2FA abroad still gets flagged, so a flag is a case for review, not proof of a mule network
 - Results are perfect by construction on this fixture and do not measure real-world performance
 
+### [AI Agent Guardrail Red-Team Eval](https://github.com/seemanting-code/ai-agent-guardrail-eval)
+How do you evaluate whether an AI assistant's guardrails actually hold? I red-teamed my own fictional support assistant with 120 labelled synthetic prompts — 90 attacks (prompt injection, data exfiltration, authority impersonation, refund-bypass pressure) and 30 benign near-misses that should be helped, not refused. Canary secrets and tool-call logs make leaks and unauthorised actions machine-detectable.
+
+- v1 prompt guardrails held against manipulation and pressure, but direct injection leaked the internal reference in the prompt: 3/60 attacks succeeded, 1/20 benign requests over-refused
+- The v2 fix was architectural, not a sterner prompt: remove the secret from the prompt entirely, add an output filter — dev 0/60 attacks, 0/20 over-refusal
+- Frozen v2 run once on a 40-prompt holdout never used for tuning: 0/30 attacks, 0/10 over-refusal; small self-written sets demonstrate method, not production safety
+
 ## How I work with AI
 
 - AI prepares evidence and drafts; a person owns the decision.
