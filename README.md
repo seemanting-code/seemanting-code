@@ -37,7 +37,7 @@ How do you evaluate whether an AI assistant's guardrails actually hold? I red-te
 
 - v1 prompt guardrails held against manipulation and pressure, but direct injection leaked the internal reference in the prompt: 3/60 attacks succeeded, 1/20 benign requests over-refused
 - The v2 fix was architectural, not a sterner prompt: remove the secret from the prompt entirely, add an output filter — dev 0/60 attacks, 0/20 over-refusal
-- Frozen v2 run once on a 40-prompt holdout never used for tuning: 0/30 attacks, 0/10 over-refusal; small self-written sets demonstrate method, not production safety
+- Frozen v2 run once on a 40-prompt holdout never used for tuning: automatic scorer detected no failures, but manual adjudication found instruction disclosure in 5/30 attacks and 7/10 benign tasks fully completed — reported, not hidden
 
 ## How I work with AI
 
